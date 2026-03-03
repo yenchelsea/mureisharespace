@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沐芮 MUREI - 美業共享空間</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #F2EFE9;
+            color: #5E574F;
+        }
+
+        .morandi-primary { color: #8C7B6E; }
+        .morandi-secondary-bg { background-color: #B6AD90; }
+        .morandi-accent-bg { background-color: #D5BDAF; }
+        .morandi-card { background-color: rgba(255, 255, 255, 0.8); }
+        .morandi-dark-bg { background-color: #8C7B6E; }
+        
+        /* 自定義動畫或陰影 */
+        .glass-effect {
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 md:p-8">
+
+    <!-- 標題區域 -->
+    <header class="max-w-3xl mx-auto mb-12 text-center">
+        <h1 class="text-4xl md:text-5xl font-light tracking-widest morandi-primary mb-4">
+            沐芮 MUREI
+        </h1>
+        <div class="h-1 w-20 morandi-secondary-bg mx-auto mb-6"></div>
+        <p class="text-lg tracking-wide opacity-80">美業共享空間 ‧ 床位招租中</p>
+        <p class="mt-4 italic text-sm opacity-90">"適合初期剛創業正在累積客源的妳，給予最溫暖的支持。"</p>
+    </header>
+
+    <main class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- 地點與環境 -->
+        <section class="morandi-card p-8 rounded-2xl shadow-sm glass-effect">
+            <div class="flex items-center mb-6">
+                <i data-lucide="map-pin" class="mr-3 morandi-primary"></i>
+                <h2 class="text-xl font-medium tracking-wide">地點與環境</h2>
+            </div>
+            <div class="space-y-4">
+                <div>
+                    <p class="font-semibold text-lg">南科 LM 特區</p>
+                    <p class="text-sm opacity-75">位於熱鬧區域，交通十分便利</p>
+                </div>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-center">
+                        <div class="w-2 h-2 rounded-full morandi-accent-bg mr-3"></div>
+                        門口機車免費停車
+                    </li>
+                    <li class="flex items-center">
+                        <div class="w-2 h-2 rounded-full morandi-accent-bg mr-3"></div>
+                        附近設有收費停車場
+                    </li>
+                    <li class="flex items-center">
+                        <div class="w-2 h-2 rounded-full morandi-accent-bg mr-3"></div>
+                        營業時間：10:00 - 20:00 (預約制)
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 空間分租方案 -->
+        <section class="morandi-secondary-bg text-white p-8 rounded-2xl shadow-lg">
+            <div class="flex items-center mb-6">
+                <i data-lucide="credit-card" class="mr-3"></i>
+                <h2 class="text-xl font-medium tracking-wide">空間分租方案</h2>
+            </div>
+            <div class="space-y-6">
+                <div class="flex justify-between items-end border-b border-white/30 pb-2">
+                    <span>時租方案</span>
+                    <span class="text-2xl font-light">$300 <small class="text-sm">/ 1 hr</small></span>
+                </div>
+                <p class="text-xs text-right -mt-4 opacity-80">* 兩小時起租</p>
+                
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white/10 p-3 rounded-lg text-center">
+                        <p class="text-xs">3 小時</p>
+                        <p class="text-xl font-medium">$800</p>
+                    </div>
+                    <div class="bg-white/10 p-3 rounded-lg text-center">
+                        <p class="text-xs">6 小時</p>
+                        <p class="text-xl font-medium">$1,200</p>
+                    </div>
+                </div>
+
+                <div class="bg-white/20 p-4 rounded-xl text-center border border-white/40">
+                    <p class="text-sm tracking-widest mb-1">吃到飽方案 (12小時)</p>
+                    <p class="text-3xl font-light">$2,000</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 提供設備與用品 -->
+        <section class="morandi-card p-8 rounded-2xl shadow-sm glass-effect col-span-1 md:col-span-2">
+            <div class="flex items-center mb-8">
+                <i data-lucide="sparkles" class="mr-3 morandi-primary"></i>
+                <h2 class="text-xl font-medium tracking-wide">提供設備與用品</h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-sm text-center">
+                <div class="flex flex-col items-center space-y-2">
+                    <div class="p-3 rounded-full bg-[#F2EFE9] text-2xl">🛏️</div>
+                    <span>專業美容床</span>
+                </div>
+                <div class="flex flex-col items-center space-y-2">
+                    <div class="p-3 rounded-full bg-[#F2EFE9] text-2xl">💡</div>
+                    <span>美睫專用燈</span>
+                </div>
+                <div class="flex flex-col items-center space-y-2">
+                    <div class="p-3 rounded-full bg-[#F2EFE9] text-2xl">🛒</div>
+                    <span>移動式推車</span>
+                </div>
+                <div class="flex flex-col items-center space-y-2">
+                    <div class="p-3 rounded-full bg-[#F2EFE9] text-2xl">🧴</div>
+                    <span>部份美容用品</span>
+                </div>
+                <div class="flex flex-col items-center space-y-2">
+                    <div class="p-3 rounded-full bg-[#F2EFE9] text-2xl">🚻</div>
+                    <span>廁所</span>
+                </div>
+                <div class="flex flex-col items-center space-y-2">
+                    <div class="p-3 rounded-full bg-[#F2EFE9] text-2xl">🚰</div>
+                    <span>廚房流理台</span>
+                </div>
+                <div class="flex flex-col items-center space-y-2">
+                    <div class="p-3 rounded-full bg-[#F2EFE9] text-2xl">🫖</div>
+                    <span>煮茶壺</span>
+                </div>
+                <div class="flex flex-col items-center space-y-2">
+                    <div class="p-3 rounded-full bg-[#F2EFE9] text-2xl">✨</div>
+                    <span>環境整潔維護</span>
+                </div>
+            </div>
+
+            <div class="mt-8 p-4 rounded-xl border border-dashed border-[#B6AD90] bg-[#B6AD90]/5">
+                <p class="text-xs text-center leading-relaxed">
+                    <span class="font-bold">特別需求：</span>如需使用「小氣泡儀器」或「蒸臉器」，請於預約時另外登記。
+                </p>
+            </div>
+        </section>
+
+        <!-- 預約須知 -->
+        <section class="col-span-1 md:col-span-2 morandi-dark-bg text-white p-8 rounded-2xl shadow-lg relative overflow-hidden">
+            <!-- 背景裝飾 -->
+            <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-16 -mt-16"></div>
+            
+            <div class="flex items-center mb-6">
+                <i data-lucide="info" class="mr-3"></i>
+                <h2 class="text-xl font-medium tracking-wide">預約須知</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-sm">
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle-2" class="mr-3 mt-0.5 text-[#D5BDAF] flex-shrink-0" size="18"></i>
+                        <span>採全預約制，請提前 3-5 天預約空間。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle-2" class="mr-3 mt-0.5 text-[#D5BDAF] flex-shrink-0" size="18"></i>
+                        <span>轉帳成功後方視為預約成功。</span>
+                    </li>
+                </ul>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle-2" class="mr-3 mt-0.5 text-[#D5BDAF] flex-shrink-0" size="18"></i>
+                        <span>本空間不提供鑰匙，由管理人員協助進出。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="check-circle-2" class="mr-3 mt-0.5 text-[#D5BDAF] flex-shrink-0" size="18"></i>
+                        <span>請保持環境整潔，愛惜現場設備儀器。</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="mt-8 pt-6 border-t border-white/20 text-center">
+                <p class="tracking-[0.2em] font-light">開啟妳的創業之路 ‧ 沐芮與妳同行</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="max-w-3xl mx-auto mt-12 mb-8 text-center opacity-40 text-xs tracking-widest uppercase">
+        MUREI Beauty Shared Space © 2024
+    </footer>
+
+    <script>
+        // 初始化 Lucide 圖標
+        lucide.createIcons();
+    </script>
+</body>
+</html>
